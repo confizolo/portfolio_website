@@ -1,0 +1,26 @@
+[[volunteering]]
+  role = "Event Coordinator"
+  company = "Pint Of Science"
+  period = "Nov 2023 - May 2024"
+  country = "UK" 
+  responsibilities = [
+    "Speaker recruitment and venue overseeing"
+  ]
+
+[[volunteering]]
+  role = "Science Communicator"
+  company = "Edinburgh Science Festival "
+  period = "Nov 2022 - April 2023"
+  country = "UK" 
+  responsibilities = [
+    "Designing and delivering of a DNA-themed game for kids"
+  ]
+
+[[volunteering]]
+  role = "Seminar Organiser"
+  company = "The University of Edinburgh"
+  period = "Nov 2022 - April 2023"
+  country = "UK" 
+  responsibilities = [
+    "Coordination of a Monthly non-academic seminar"
+  ]

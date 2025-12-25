@@ -1,0 +1,20 @@
+[[projects]]
+title = "Polymer ligation in PBC"
+description = "Implementation of a method to avoid finite size issue due to the cyclisation of a polymer through the periodic boundaries"
+tech = "C++, MPI"
+image = "/images/projects/ligation.png"
+link = "https://git.ecdf.ed.ac.uk/taplab/fix_bond_create_mol"
+
+[[projects]]
+title = "Loop Extrusion and Briding in LAMMPS"
+description = "Implementation of a LAMMPS Fix to model Loop Extrusion and Bridging driven by SMC Molecules"
+tech = "C++, MPI"
+image = "/images/projects/le.png"
+link = "https://git.ecdf.ed.ac.uk/taplab/smc-lammps"
+
+[[projects]]
+title = "MLKnots"
+description = "Feature engineering and prediction of Knotted IDs in MD Simulations"
+tech = "Python, Numpy, Tensorflow"
+image = "/images/projects/ml.png"
+link = "https://git.ecdf.ed.ac.uk/taplab/mlknotsproject"

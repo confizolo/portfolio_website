@@ -1,0 +1,27 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+theme = 'hugo-noir'
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true # Recommended for clearer URLs like /en/blog, /es/blog
+
+
+title = "Filippo Conforto"
+weight = 1
+contentDir = "content" # Ensure you have this directory
+[menu]
+    [[menu.main]]
+        name = "Experience"
+        pageRef = "/experience/"
+        URL = "/experience/"
+        weight = 1
+    [[menu.main]]
+        name = "Projects"
+        pageRef = "/projects/"
+        URL = "/projects/"
+        weight = 2
+    [[menu.main]]
+        name = "Research"
+        pageRef = "/research/"
+        URL = "/research/"
+        weight = 3

@@ -1,0 +1,23 @@
+{{ define "main" }}
+<div class="container mx-auto px-4 py-12">
+    <h1 class="text-4xl font-bold mb-8 text-text-primary-light dark:text-text-primary-dark">{{ .Title }}</h1>
+    <div class="space-y-6">
+        {{ range .Pages }}
+        <article class="border border-border-primary-light dark:border-border-primary-dark rounded-lg p-6 bg-white dark:bg-neutral-800">
+            <a href="{{ .LinkTitle }}" target="_blank" rel="noopener noreferrer" class="text-accent-light dark:text-accent-dark hover:text-text-primary-light dark:hover:text-text-primary-dark">
+            <h2 class="text-text-secondary-light dark:text-text-secondary-dark text-lg mb-1">
+                    {{ .Title }} <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="opacity-70 group-hover:opacity-100 transition-opacity duration-200 inline-block"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+            </h2>
+            {{ if .Description }}
+            <p class="text-text-secondary-light dark:text-text-secondary-dark">{{ .Description }}</p>
+            {{ end }}
+            {{ if .Date }}
+            <time class="text-sm text-text-secondary-light dark:text-text-secondary-dark">{{ .Date.Format "January 2, 2006" }}</time>
+            {{ end }}
+        </a>
+        </article>
+        {{ end }}
+    </div>
+</div>
+{{ end }} 
+

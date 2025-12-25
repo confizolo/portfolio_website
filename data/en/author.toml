@@ -1,0 +1,9 @@
+[author]
+  name = "Filippo Conforto"
+  location = "Edinburgh, UK"
+  description = "Interdisciplinary Computational Physicist, Data Scientist, Software Engineer. Ph.D. candidate at the University of Edinburgh, developing simulation modules and machine learning models for active DNA topology and dynamics."
+  profile_image = "/images/profile.png" 
+  # Social links
+  email = "filippo.conforto (at) ed.ac.uk"
+  github = "https://github.com/Confizolo"
+  linkedin = "https://www.linkedin.com/in/filippo-conforto/"

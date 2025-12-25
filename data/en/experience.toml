@@ -1,0 +1,36 @@
+[[experience]]
+  role = "Ph.D. Candidate"
+  company = "University of Edinburgh"
+company_link = "https://www.ed.ac.uk/" 
+  period = "Nov 2022 - Present"
+  country = "UK" # New field for region/country
+  # description = "Longer description of the role..." # Optional detailed description
+  responsibilities = [
+    "Developing MPI, C++ simulation modules for LAMMPS",
+    "Developing ML models for DNA Topology Classification.",
+    "Analysing simulation data a providing physical predictions.",
+    "Co-supervsion of Master Students.",
+  ]
+  technologies = ["C++", "Python", "ML"]
+
+[[experience]]
+  role = "Teaching Assistant"
+  company_link = "https://www.ed.ac.uk/" 
+  company = "University of Edinburgh"
+  period = "Nov 2022 - Present"
+  country = "UK"
+  responsibilities = [
+    "Supervised course tutorials for classes of 60+ students.",
+  ]
+
+[[experience]]
+  role = "AI Team Intern"
+  company = "UNOX SPA"
+  company_link = "https://www.unox.com" 
+  period = "Oct 2020 - Nov 2022"
+  country = "Italy"
+  responsibilities = [
+    "Developing a Digital-Twin for the thermodynamics of a Oven.",
+    "Data analysis and ML testing for predictive mantainance."
+  ]
+  technologies = ["Python", "C++", "ML"]

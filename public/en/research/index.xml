@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Filippo Conforto</title>
+    <link>http://localhost:1313/en/research/</link>
+    <description>Recent content on Filippo Conforto</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/en/research/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Active Fluidification of Entangled Polymers by Loop Extrusion</title>
+      <link>http://localhost:1313/en/research/loop_extr/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/research/loop_extr/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Geometric learning of knot topology</title>
+      <link>http://localhost:1313/en/research/ml_knots/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/research/ml_knots/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Complex rheology of condensin in entangled DNA</title>
+      <link>http://localhost:1313/en/research/loop_extr_2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/research/loop_extr_2/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
