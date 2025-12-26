@@ -3,14 +3,14 @@ title = "Polymer ligation in PBC"
 description = "Implementation of a method to avoid finite size issue due to the cyclisation of a polymer through the periodic boundaries"
 tech = "C++, MPI"
 image = "/images/projects/ligation.png"
-link = "https://git.ecdf.ed.ac.uk/taplab/fix_bond_create_mol"
+link = "https://github.com/Confizolo/fix_bond_create_mol"
 
 [[projects]]
 title = "Loop Extrusion and Briding in LAMMPS"
 description = "Implementation of a LAMMPS Fix to model Loop Extrusion and Bridging driven by SMC Molecules"
 tech = "C++, MPI"
 image = "/images/projects/le.png"
-link = "https://git.ecdf.ed.ac.uk/taplab/smc-lammps"
+link = "https://github.com/Confizolo/smc_mod_lammps"
 
 [[projects]]
 title = "MLKnots"

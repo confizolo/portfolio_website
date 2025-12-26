@@ -3,15 +3,10 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
-        
+        <title>{{ if .IsHome }}{{ title .Site.Title | title }}{{ else }}{{ title .Section }} - {{ title .Site.Title }}{{ end }}</title>
+
         <!-- Favicon here-->
-        <link rel="apple-touch-icon" sizes="180x180" href="{{ .Site.BaseURL }}favicon_io/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="{{ .Site.BaseURL }}favicon_io/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="{{ .Site.BaseURL }}favicon_io/favicon-16x16.png">
-        <link rel="manifest" href="{{ .Site.BaseURL }}favicon_io/site.webmanifest">        
-        <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
-        <link rel="preload" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" as="style">            
+        <link rel="icon" type="image/svg" sizes="32x32" href="/images/favicon.svg">           
         <style>
             html, body {
                 background-color: #FFFFFF; 

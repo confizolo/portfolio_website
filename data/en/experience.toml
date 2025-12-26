@@ -1,3 +1,4 @@
+
 [[experience]]
   role = "Ph.D. Candidate"
   company = "University of Edinburgh"
@@ -8,7 +9,7 @@ company_link = "https://www.ed.ac.uk/"
   responsibilities = [
     "Developing MPI, C++ simulation modules for LAMMPS",
     "Developing ML models for DNA Topology Classification.",
-    "Analysing simulation data a providing physical predictions.",
+    "Analysing simulation data and providing physical predictions.",
     "Co-supervsion of Master Students.",
   ]
   technologies = ["C++", "Python", "ML"]
@@ -20,7 +21,7 @@ company_link = "https://www.ed.ac.uk/"
   period = "Nov 2022 - Present"
   country = "UK"
   responsibilities = [
-    "Supervised course tutorials for classes of 60+ students.",
+    "Supervising course tutorials for classes of 60+ students.",
   ]
 
 [[experience]]
