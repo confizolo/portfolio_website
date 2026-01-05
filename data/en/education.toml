@@ -1,0 +1,26 @@
+[[education]]
+  role = "M.Sc. Physics of Data"
+  company = "Università di Padova"
+company_link = "https://www.unipd.it/" 
+  period = "Sept 2020 - Sept 2022"
+  country = "Italy" # New field for region/country
+  # description = "Longer description of the role..." # Optional detailed description
+  coursework = [
+    "Python, AI (Machine Learning, Deep Learning, Reinforcement Learning)",
+    "Distributed Data Engineering (Spark, Kafka)",
+    "Accelerated Data Processing (GPU, FPGA, VHDL) and Storage (RAID)",
+    "Bayesian Statistics and Data Analysis (R, MCMC)",
+    "Complex Systems and Statistical Mechanics"
+  ]
+
+[[education]]
+  role = "B.Sc. Physics"
+  company = "Università di Padova"
+company_link = "https://www.unipd.it/" 
+  period = "Sept 2017 - Sept 2020"
+  country = "Italy" # New field for region/country
+  # description = "Longer description of the role..." # Optional detailed description
+  coursework = [
+    "Advanced Calculus",
+    "Classical and Quantum Physics"
+  ]
