@@ -1,0 +1,44 @@
+{{ define "main" }}
+<div class="w-full md:w-3/4 lg:w-1/2 mx-auto px-4 py-12">
+    <h1 class="text-5xl font-bold mb-12 text-text-primary-light dark:text-text-primary-dark">{{ .Title }}</h1>
+    
+    <div class="space-y-16 max-w-3xl mx-auto">
+        {{ $photographyData := index site.Data .Language.Lang "photography" }}
+        {{ range $photographyData.photography }}
+        <div class="group">
+            <h3 class="text-2xl font-medium text-accent-light dark:text-accent-dark mb-6">{{ .title }}</h3>
+            {{ if .summary }}
+            <p class="text-text-secondary-light dark:text-text-secondary-dark mb-6 prose">{{ .summary }}</p>
+            {{ end }}
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
+                {{ range .photos }}
+                <div class="overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-700">
+                    <img src="{{ . }}" alt="Unavailable" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300">
+                </div>
+                {{ end }}
+            </div>
+            
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-2">
+                {{ range .tags }}
+                {{ if ne . "" }}
+                <span class="px-2 py-1 text-xs bg-bg-primary-light dark:bg-bg-tertiary-dark text-text-secondary-light dark:text-text-secondary-dark border border-border-primary-light dark:border-border-primary-dark rounded-md">{{ . }}</span>
+                {{ end }}
+                {{ end }}
+            </div>
+        </div>
+        {{ end }}
+    </div>
+</div>
+
+<style>
+    .prose {
+        color: #4b5563; 
+    }
+    html.dark .prose {
+        color: #9ca3af; 
+    }
+</style>
+
+{{ end }}
