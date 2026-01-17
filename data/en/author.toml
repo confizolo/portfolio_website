@@ -1,9 +1,9 @@
 [author]
   name = "Filippo Conforto"
   location = "Edinburgh, UK"
-  description = "I am an Interdisciplinary Computational Physicist and Ph.D. candidate at the University of Edinburgh, where I develop custom C++ Modules and Machine Learning predictors for Large-Scale Molecular Dynamics systems."
+  description = "Hello! I am Filippo, a Physicist and Data Scientist interested in studying Complex Systems with Computational Models and Applied AI. \n I am currently a Physics Ph.D. candidate at the University of Edinburgh, where I develop custom C++ modules and Machine Learning predictors for Large-Scale Molecular Dynamics systems. \n Previously, I worked on Predictive Mantainance models and Digital Twins at UNOX while pursuing a M.Sc. in Physics of Data. \n In my free time I enjoy photograpy, hiking and reading!"
   profile_image = "/images/profile.png" 
   # Social links
   email = "filippo.conforto (at) ed.ac.uk"
-  github = "https://github.com/Confizolo"
+  github = "https://github.com/confizolo"
   linkedin = "https://www.linkedin.com/in/filippo-conforto/"

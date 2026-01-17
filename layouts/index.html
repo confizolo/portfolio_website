@@ -23,7 +23,10 @@
                 </p>
                 </div>
             </div>
-            <p class="text-xl mb-6 text-text-primary-light dark:text-text-primary-dark">{{ .description }}</p>
+            {{ $paragraphs := split .description "\n" }}
+            {{ range $paragraphs }}
+            <p class="text-xl mb-6 text-text-primary-light dark:text-text-primary-dark">{{ . }}</p>
+            {{ end }}
 
             <p class="text-xl mb-6 text-text-primary-light dark:text-text-primary-dark">Found anything interesting? Feel free to contact me!</p>
             </div>
