@@ -1,6 +1,6 @@
 [[projects]]
 title = "Polymer ligation in PBC"
-description = "Implementation of a method to avoid finite size issue due to the cyclisation of a polymer through the periodic boundaries"
+description = "Implementation of a method to avoid finite size issues in the cyclisation of a polymer through the periodic boundaries"
 tech = "C++, MPI"
 image = "/images/projects/ligation.png"
 link = "https://github.com/Confizolo/fix_bond_create_mol"
@@ -18,3 +18,10 @@ description = "Feature engineering and prediction of Knotted IDs in MD Simulatio
 tech = "Python, Numpy, Tensorflow"
 image = "/images/projects/ml.png"
 link = "https://git.ecdf.ed.ac.uk/taplab/mlknotsproject"
+
+[[projects]]
+title = "Physics of Data Projects"
+description = "Applied AI, Bayesian techniques and Hardware design project for the M.Sc. in Physics of Data"
+tech = "Python, Numpy, Pytorch, VHDL, R"
+image = "/images/projects/PoDProjects.png"
+link = "https://github.com/confizolo/PoDProjects/"

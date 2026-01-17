@@ -29,3 +29,9 @@ contentDir = "content" # Ensure you have this directory
         pageRef = "/research/"
         URL = "/research/"
         weight = 3
+    [[menu.main]]
+        name = "Photography"
+        pageRef = "/photography/"
+        URL = "/photography/"
+        weight = 4
+
