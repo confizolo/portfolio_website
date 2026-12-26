@@ -6,7 +6,7 @@ image = "/images/projects/ligation.png"
 link = "https://github.com/Confizolo/fix_bond_create_mol"
 
 [[projects]]
-title = "Loop Extrusion and Briding in LAMMPS"
+title = "Loop Extrusion and Bridging in LAMMPS"
 description = "Implementation of a LAMMPS Fix to model Loop Extrusion and Bridging driven by SMC Molecules"
 tech = "C++, MPI"
 image = "/images/projects/le.png"

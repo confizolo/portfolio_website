@@ -1,26 +1,39 @@
 [[research]]
-title = "Complex rheology of condensin in entangled DNA"
-date = "2025-06-08"
-summary = "Structural-Maintenance-of-Chromosome (SMC) complexes such as condensins are well-known to dictate the folding and entanglement of interphase and mitotic chromosomes. However, their role in modulating the rheology and viscoelasticity of entangled DNA is not fully understood. In this work, we discover that physiological concentrations of yeast condensin increase both the effective viscosity and elasticity of dense solutions of λ-DNA even in absence of ATP. By combining biochemical assays and single-molecule imaging, we discover that yeast condensin can proficiently bind double-stranded DNA through its hinge domain, in addition to its heads. We further discover that presence of ATP fluidifies the entangled solution possibly by activating loop extrusion. Finally, we show that the observed rheology can be understood by modelling SMCs as transient crosslinkers in bottle-brush-like entangled polymers. Our findings help us to understand how SMCs affect the rheology and dynamics of the genome."
+title = "Learning to Classify Threading in Melts of Rings"
+venue = "arXiv:2610.01621 (preprint)"
+date = "2026-10-01"
+summary = "Dense melts of nonconcatenated ring polymers exhibit anomalous dynamics and nonlinear rheology, in some cases linked to long-lived inter-ring threading entanglement. Detecting these geometric constraints remains computationally demanding, with different methods being based on different geometric features tuned to specific models. Here, we introduce a machine-learning framework that detects threading directly from the writhe of ring conformations and we demonstrate its broad generalisability. Trained on simulations of isolated, distance-constrained pairs of short rings, a one-dimensional convolutional neural network (CNN1D) operating on the writhe profile classifies threading states with over 98% accuracy on held-out ring pairs. Remarkably, this model generalises without retraining to equilibrium dense melts spanning a wide range of densities and chain lengths (N = 100 to 1600), maintaining true-positive rates above 91% with false-positive rates near zero. Misclassified conformations are limited to physically ambiguous, shallow threading events which are arguably not impacting the dynamics of the rings. Effectively, writhe captures the interaction between the two rings, allowing writhe-based classifiers to improve the topological analysis of large ring-polymer systems with a 3-fold speed-up over the state-of-the-art minimal-surface detection. These results establish the writhe-trained neural networks as an accurate, scalable tool for characterising entanglement in ring polymer melts."
+authors = ["F. Conforto", "R. Staňo", "J. Smrek", "D.Michieletto"]
+content = """
+"""
+link="https://arxiv.org/abs/2610.01621"
+
+[[research]]
+title = "Yeast condensin acts as a transient intermolecular crosslinker in entangled DNA"
+venue = "Nucleic Acids Research 54(3), gkag044 (2026)"
+date = "2026-01-22"
+summary = "Structural-Maintenance-of-Chromosome (SMC) complexes, such as condensins, organise the folding of chromosomes. However, their role in modulating the entanglement of DNA and chromatin is not fully understood. To address this question, we perform single-molecule and bulk characterisation of yeast condensin in entangled DNA. First, we discover that yeast condensin can proficiently bind double-stranded DNA through its hinge domain, in addition to its heads. Through bulk microrheology assays, we then discover that physiological concentrations of yeast condensin increase both the viscosity and elasticity of dense solutions of λ-DNA, suggesting that condensin acts as a crosslinker in entangled DNA, stabilising entanglements rather than resolving them and contrasting the popular theoretical picture where SMCs purely drive the formation of segregated, bottle-brush-like chromosome structures. We further discover that the presence of ATP fluidifies the solution – likely by activating loop extrusion – but does not recover the viscosity measured in the absence of protein. Finally, we show that the observed rheology can be understood by modelling SMCs as transient crosslinkers in bottle-brush-like entangled polymers. Our findings help us to understand how SMCs affect the dynamics and entanglement of genomes."
 authors = ["F. Conforto", "A. Valdes", "W. Vanderlinden", "D.Michieletto"]
 content = """
 """
-link="https://www.biorxiv.org/content/10.1101/2025.06.04.657969v1.abstract"
+link="https://doi.org/10.1093/nar/gkag044"
 
 [[research]]
 title = "Active Fluidification of Entangled Polymers by Loop Extrusion"
+venue = "Physical Review Research 6, 033160 (2024)"
 date = "2024-08-12"
 summary = "Loop extrusion is one of the main processes shaping chromosome organization across the cell cycle, yet its role in regulating deoxyribonucleic acid (DNA) entanglement and nucleoplasm viscoelasticity remains overlooked. We simulate entangled solutions of linear polymers under the action of generic loop extruding factors (LEFs) with a model that fully accounts for topological constraints and LEF-DNA uncrossability. We discover that extrusion drives the formation of bottlebrushlike structures which significantly lower the entanglement and effective viscosity of the system through an active fluidification mechanism. Interestingly, this fluidification displays an optimum at one LEF every 300–3000 base pairs. In marked contrast with entangled linear chains, the viscosity of extruded chains scales linearly with polymer length, yielding up to 1000-fold fluidification in our system. Our results illuminate how intrachain loop extrusion contributes to actively modulate genome entanglement and viscoelasticity in vivo."
 authors = ["F. Conforto", "Y. Fosado", "D.Michieletto"]
 content = """
 """
-link="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.6.033160"
+link="https://doi.org/10.1103/PhysRevResearch.6.033160"
 
 [[research]]
 title = "Geometric learning of knot topology"
+venue = "Soft Matter 20(1), 71-78 (2024)"
 date = "2023-10-20"
 summary = "Knots are deeply entangled with every branch of science. One of the biggest open challenges in knot theory is to formalise a knot invariant that can unambiguously and efficiently distinguish any two knotted curves. Additionally, the conjecture that the geometrical embedding of a curve encodes information on its underlying topology is, albeit physically intuitive, far from proven. Here we attempt to tackle both these outstanding challenges by proposing a neural network (NN) approach that takes as input a geometric representation of a knotted curve and tries to make predictions of the curve's topology. Intriguingly, we discover that NNs trained with a so-called geometrical “local writhe” representation of a knot can distinguish curves that share one or many topological invariants and knot polynomials, such as mutant and composite knots, and can thus classify knotted curves more precisely than some knot polynomials. Additionally, we also show that our approach can be scaled up to classify all prime knots up to 10-crossings with more than 95% accuracy. Finally, we show that our NNs can also be trained to solve knot localisation problems on open and closed curves. Our main discovery is that the pattern of “local writhe” is a potentially unique geometric signature of the underlying topology of a curve. We hope that our results will suggest new methods for quantifying generic entanglements in soft matter and even inform new topological invariants."
 authors = ["J. Sleiman", "F. Conforto", "Y. Fosado", "D.Michieletto"]
 content = """
 """
-link="https://pubs.rsc.org/en/content/articlehtml/2024/sm/d3sm01199b"
+link="https://doi.org/10.1039/d3sm01199b"

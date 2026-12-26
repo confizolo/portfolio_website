@@ -1,17 +1,41 @@
+[[experience]]
+  role = "Postdoctoral Researcher"
+  company = "Institute of Science and Technology Austria"
+company_link = "https://www.ista.ac.at/" 
+  period = "Oct 2026 - Present"
+  country = "Austria" # New field for region/country
+  # description = "Longer description of the role..." # Optional detailed description
+  responsibilities = [
+    "Mentored a PhD student in project development and writing.",
+    "Developed research projects combining experiments and simulations.",
+  ]
+  technologies = ["C++", "Python", "ML"]
+
+[[experience]]
+  role = "Digital Research Ambassador"
+  company = "Digital Research Services - UoE"
+company_link = "https://www.ed.ac.uk/" 
+  period = "May 2026 - July 2026"
+  country = "UK" # New field for region/country
+  # description = "Longer description of the role..." # Optional detailed description
+  responsibilities = [
+    "Used R to develop novel algorithms for the interpretation of Random Forests.",
+  ]
+  technologies = ["C++", "Python", "ML"]
 
 [[experience]]
   role = "Ph.D. Candidate"
   company = "University of Edinburgh"
 company_link = "https://www.ed.ac.uk/" 
-  period = "Nov 2022 - Present"
+  period = "Nov 2022 - May 2026"
   country = "UK" # New field for region/country
   # description = "Longer description of the role..." # Optional detailed description
   responsibilities = [
-    "Developed and maintained (Git/Gitlab) two custom C++ (MPI) parallelised modules.",
-    "Run optimisation and simulations over SLURM computer clusters.",
-    "Built Python pipelines (NumPy, Pandas) to process simulated data and provide predictions.",
-    "Co-supervised two master students in computational physics projects.",
-    "Organised of workshops and events for the scientific community."
+    "Developed and maintained two MPI-parallelised C++ modules using Git and GitLab.",
+    "Ran simulations and optimisations on SLURM clusters.",
+    "Built Python pipelines (NumPy, Pandas) to process simulation data and make predictions.",
+    "Co-supervised two master's students on computational physics projects.",
+    "Organised workshops and events for the scientific community."
   ]
   technologies = ["C++", "Python", "ML"]
 
@@ -19,10 +43,12 @@ company_link = "https://www.ed.ac.uk/"
   role = "Teaching Assistant"
   company_link = "https://www.ed.ac.uk/" 
   company = "University of Edinburgh"
-  period = "Nov 2022 - Present"
+  period = "Nov 2022 - March 2026"
   country = "UK"
   responsibilities = [
-    "Delivered technical tutorials in Computational Physics to classes of 60+ students.",
+    "Taught Computational Physics tutorials to classes of 60+ students.",
+    "Delivered Statistical Mechanics tutorials to groups of 10+ students.",
+
   ]
 
 [[experience]]
@@ -32,8 +58,8 @@ company_link = "https://www.ed.ac.uk/"
   period = "Oct 2020 - Nov 2022"
   country = "Italy"
   responsibilities = [
-    "Analysed NoSQL databases (MongoDB) containing oven sensor data and service calls.",
-    "Built Machine Learning models (SVM, Random Forest) which predicted the occurrence of warnings.",
-    "Developed an early-stage Digital-Twin for ovens"
+    "Analysed oven sensor data and service calls stored in MongoDB.",
+    "Built SVM and Random Forest models that predicted oven warnings.",
+    "Developed an early-stage digital twin for ovens."
   ]
   technologies = ["Python", "C++", "ML"]

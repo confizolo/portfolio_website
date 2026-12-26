@@ -1,19 +1,19 @@
-# The 'row1' array populates the top carousel
+# Top carousel: languages, ordered by how much they show up in github.com/confizolo
 row1 = [
   { icon = "devicon-python-plain", name = "Python" },
+  { icon = "devicon-cplusplus-plain", name = "C++" },
+  { icon = "devicon-r-plain", name = "R" },
+  { icon = "devicon-julia-plain", name = "Julia" },
+  { icon = "devicon-bash-plain", name = "Bash" },
+  { icon = "devicon-vhdl-plain", name = "VHDL" },
+]
+
+# Bottom carousel: tools and libraries
+row2 = [
   { icon = "devicon-jupyter-plain", name = "Jupyter" },
   { icon = "devicon-scikitlearn-plain", name = "SK-Learn" },
   { icon = "devicon-opencv-plain", name = "OpenCV" },
-  { icon = "devicon-cplusplus-plain", name = "C++" },
   { icon = "devicon-linux-plain", name = "Linux" },
-]
-
-# The 'row2' array populates the bottom carousel
-row2 = [
-  { icon = "devicon-r-plain", name = "R" },
-  { icon = "devicon-bash-plain", name = "Bash" },
   { icon = "devicon-docker-plain", name = "Docker" },
-  { icon = "devicon-matlab-plain", name = "Matlab" },
-  { icon = "devicon-html5-plain", name = "Html" },
   { icon = "devicon-git-plain", name = "Git" },
 ]

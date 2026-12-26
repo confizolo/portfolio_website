@@ -1,7 +1,4 @@
 {{ define "main" }}
-<head>
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-</head>
 <div class="w-full md:w-4/5 lg:w-3/5 mx-auto px-14 py-12">
     <!-- Hero Section -->
     {{ $authorData := index site.Data .Language.Lang "author" }}
@@ -106,6 +103,22 @@
         {{ warnf "No tech stack data found for language %q. Please define either data/%s/tech.(yaml|toml|json) or params.tech in config." .Language.Lang }}
     {{ end }}
 
+    <!-- Publications -->
+    {{ with (index site.Data .Language.Lang "research") }}
+    <section class="mb-16">
+        <h2 class="text-4xl font-bold mb-5">Publications</h2>
+        <ul class="space-y-4 max-w-3xl mx-auto">
+            {{ range .research }}
+            <li>
+                <a href="{{ .link }}" target="_blank" rel="noopener noreferrer" class="text-xl font-medium text-accent-light dark:text-accent-dark hover:underline">{{ .title }}</a>
+                <p class="text-text-secondary-light dark:text-text-secondary-dark">{{ delimit .authors ", " }}</p>
+                <p class="text-text-secondary-light dark:text-text-secondary-dark italic">{{ .venue }}</p>
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+    {{ end }}
+
     <!-- Experience Section -->
     {{ $experienceData := index site.Data .Language.Lang "experience" }}
     {{ $experience := cond (and $experienceData $experienceData.experience) $experienceData.experience site.Params.experience }}
@@ -159,7 +172,7 @@
             <div class="project-card relative overflow-hidden rounded-lg bg-[#121212] border border-gray-700 transition-all duration-300 group">
                 <div class="aspect-w-16 aspect-h-9 overflow-hidden relative">
                     <div class="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-purple-500/20 z-10"></div>
-                    <img src="{{ .image }}" alt="{{ .title }}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <img loading="lazy" src="{{ .image }}" alt="{{ .title }}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-60 z-20"></div>
                     
                     <!-- Content that moves up on hover -->

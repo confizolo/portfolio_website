@@ -12,9 +12,10 @@
             {{ end }}
             <!-- Gallery Grid -->
             <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
-                {{ range .photos }}
+                {{ $title := .title }}
+                {{ range $i, $photo := first 6 .photos }}
                 <div class="overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-700">
-                    <img src="{{ . }}" alt="Unavailable" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300">
+                    <img src="{{ $photo }}" alt="{{ $title }}, photo {{ add $i 1 }}" loading="lazy" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-300">
                 </div>
                 {{ end }}
             </div>

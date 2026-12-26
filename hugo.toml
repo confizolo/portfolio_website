@@ -17,21 +17,24 @@ contentDir = "content" # Ensure you have this directory
         name = "Experience"
         pageRef = "/experience/"
         URL = "/experience/"
-        weight = 1
+        weight = 2
         title = "Experience"
     [[menu.main]]
         name = "Projects"
         pageRef = "/projects/"
         URL = "/projects/"
-        weight = 2
+        weight = 3
     [[menu.main]]
         name = "Research"
         pageRef = "/research/"
         URL = "/research/"
-        weight = 3
+        weight = 1
     [[menu.main]]
         name = "Photography"
         pageRef = "/photography/"
         URL = "/photography/"
         weight = 4
 
+
+[params]
+    description = "Filippo Conforto: physicist and data scientist studying complex systems with computational models and applied AI."
